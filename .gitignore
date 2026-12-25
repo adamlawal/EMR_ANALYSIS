@@ -28,3 +28,4 @@ data/processed/*.xlsx
 data/processed/*.csv
 *.xlsx
 *.csv
+*.tsbuildinfo
